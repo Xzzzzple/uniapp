@@ -1,0 +1,51 @@
+{
+  "pages": [
+    {
+      "path": "pages/index",
+      "type": "home",
+      "style": {
+        "navigationBarTitleText": "家庭菜谱"
+      }
+    },
+    {
+      "path": "pages/add-dish/index",
+      "style": {
+        "navigationBarTitleText": "添加菜品"
+      }
+    },
+    {
+      "path": "pages/edit-meal/index",
+      "style": {
+        "navigationBarTitleText": "选择菜品"
+      }
+    }
+  ],
+  "globalStyle": {
+    "backgroundColor": "#f5f5f5",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ff9500",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "家庭菜谱",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#ff9500",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index",
+        "text": "本周菜谱",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/add-dish/index",
+        "text": "添加菜品",
+        "iconPath": "static/tab-add.png",
+        "selectedIconPath": "static/tab-add-active.png"
+      }
+    ]
+  }
+}
